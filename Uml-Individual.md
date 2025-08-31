@@ -1,2 +1,5 @@
 Buenas tardes, adjunto uml individual. Carlos Julian Rojas Romero-20241020039
 <img width="1600" height="1203" alt="image" src="https://github.com/user-attachments/assets/e44250d9-4482-4927-a793-0e0eb17021be" />
+
+Angel Andres Diaz Vergara 20231020056
+<img width="1131" height="787" alt="Clases" src="https://github.com/user-attachments/assets/d9360255-1cc0-4301-b732-5ad3e33d5658" />
