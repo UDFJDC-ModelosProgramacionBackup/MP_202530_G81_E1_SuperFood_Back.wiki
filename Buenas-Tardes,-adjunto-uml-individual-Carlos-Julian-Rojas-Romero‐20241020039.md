@@ -1,1 +1,0 @@
-<img width="4740" height="3565" alt="Uml Superfood" src="https://github.com/user-attachments/assets/ac3cd7f9-a6b6-4029-ac6b-6382c76915a7" />
