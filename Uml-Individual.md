@@ -6,3 +6,6 @@ Angel Andres Diaz Vergara - 20231020056
 
 Nicolas Hernandez Vega - 20241020121
 <img width="909" height="838" alt="Modelo individual" src="https://github.com/user-attachments/assets/934b4d26-f148-4e42-82eb-2bd020772b7f" />
+
+Didier Stiveen Torres Gil - 20241020023
+<img width="1715" height="898" alt="Bases de datos modelo" src="https://github.com/user-attachments/assets/bc3ce4fd-544b-4eaa-a985-1824a821a54d" />
