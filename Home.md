@@ -1,4 +1,3 @@
-# Indice
 
 # Bienvenido a la Wiki
 
