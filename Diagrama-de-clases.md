@@ -20,39 +20,39 @@
 <img width="1211" height="855" alt="ClasesConsolidado" src="https://github.com/user-attachments/assets/60dedff1-c31d-4d7c-8d99-1a49c220cae9" />
 
 # Glosario
-Usuario
+* Usuario
 
 Persona registrada en la plataforma. Puede ser comensal, chef aficionado o chef profesional. Contiene información básica como nombre, correo y rol.
 
-Chef
+* Chef
 
 Usuario que puede crear, editar y eliminar recetas. Puede ser aficionado o profesional.
 
-Profesional
+* Profesional
 
 Chef con cuenta verificada. Puede ofrecer servicios culinarios y asociar restaurantes a su perfil.
 
-Restaurante
+* Restaurante
 
 Establecimiento asociado a un chef profesional. Se caracteriza por su nombre, ubicación, categoría (ej. brunch, almuerzo) y horario.
 
-Servicio
+* Servicio
 
 Oferta que un chef profesional brinda en la plataforma, como clases personalizadas, catering o comidas especiales.
 
-Comentario
+* Comentario
 
 Opinión que un usuario deja sobre una receta o un servicio. Incluye calificación, texto y autor.
 
-Receta
+* Receta
 
 Platillo que contiene descripción, pasos de preparación, tiempo estimado y número de porciones. Está compuesta por ingredientes y puede tener comentarios.
 
-Ingrediente
+* Ingrediente
 
 Elemento básico de una receta, con nombre, categoría (proteína, carbohidrato, grasa, etc.) y cantidad.
 
-Foto
+* Foto
 
 Imagen asociada a recetas, ingredientes, restaurantes o servicios, utilizada para complementar la información visualmente.
 
