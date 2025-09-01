@@ -2,14 +2,15 @@
 ### Nombre del equipo
  idk/>.</
 ### Integrantes
-* Diaz Vergara Angel Andres
-* Hernandez Vega Nicolas
-* Rojas Romero Carlos Julian
-* Torres Gil Didier Steveen
+Acevedo Baldovino Sebastian Ricardo - 20222020095  
+Diaz Vergara Angel Andres - 20231020056  
+Hernandez Vega Nicolas  
+Rojas Romero Carlos Julian  
+Torres Gil Didier Steveen - 20241020023  
 
 ### Lider
 
-* Diaz Vergara Angel Andres
+Diaz Vergara Angel Andres
 
 ### Reglas
 * Asistir completamente a todas las clases y reuniones
