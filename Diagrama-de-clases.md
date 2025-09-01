@@ -12,4 +12,8 @@
 * Didier Stiveen Torres Gil - 20241020023
 <img width="1715" height="898" alt="Bases de datos modelo" src="https://github.com/user-attachments/assets/bc3ce4fd-544b-4eaa-a985-1824a821a54d" />
 
+* Sebastian Ricardo Acevedo Baldovino - 20222020095
+<img width="717" height="822" alt="Diagrama modelos drawio" src="https://github.com/user-attachments/assets/df71ceda-e919-41ea-ae48-c9604e9b34c9" />
+
+
 # Consolidado
