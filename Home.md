@@ -1,11 +1,11 @@
 # Funcionamiento del equipo
 ### Nombre del equipo
- idk/>.</
+ Devlicious />.</
 ### Integrantes
 Acevedo Baldovino Sebastian Ricardo - 20222020095  
 Diaz Vergara Angel Andres - 20231020056  
-Hernandez Vega Nicolas  
-Rojas Romero Carlos Julian  
+Hernandez Vega Nicolas - 20241020121
+Rojas Romero Carlos Julian - 20241020039  
 Torres Gil Didier Steveen - 20241020023  
 
 ### Lider
