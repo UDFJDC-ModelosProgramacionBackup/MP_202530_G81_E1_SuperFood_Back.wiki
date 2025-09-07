@@ -15,9 +15,13 @@
 * Sebastian Ricardo Acevedo Baldovino - 20222020095
 <img width="717" height="822" alt="Diagrama modelos drawio" src="https://github.com/user-attachments/assets/df71ceda-e919-41ea-ae48-c9604e9b34c9" />
 
+# Primer Consolidado
+<img width="1211" height="855" alt="Diagrama sin título drawio (4)" src="https://github.com/user-attachments/assets/75a3250a-5974-404d-b1a1-1e0e3092361f" />
 
-# Consolidado
-<img width="1511" height="805" alt="image" src="https://github.com/user-attachments/assets/5d0314da-42c0-4ec5-a45d-e6db0c932975" />
+
+# Consolidado Actualizado con patrón strategy
+<img width="1366" height="705" alt="Clases drawio (1)" src="https://github.com/user-attachments/assets/39f5bfc3-29b1-463a-81db-eb76ee99ffab" />
+
 
 # Glosario
 * Usuario
