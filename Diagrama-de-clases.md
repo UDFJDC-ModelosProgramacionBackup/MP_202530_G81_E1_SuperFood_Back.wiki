@@ -17,7 +17,7 @@
 
 
 # Consolidado
-<img width="1741" height="835" alt="strategy drawio" src="https://github.com/user-attachments/assets/953a55ca-aea8-4c84-a048-aaf651d2dd65" />
+<img width="1511" height="805" alt="image" src="https://github.com/user-attachments/assets/5d0314da-42c0-4ec5-a45d-e6db0c932975" />
 
 # Glosario
 * Usuario
