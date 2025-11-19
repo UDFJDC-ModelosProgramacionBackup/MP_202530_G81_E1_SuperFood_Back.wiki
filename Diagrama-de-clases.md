@@ -19,8 +19,8 @@
 <img width="1211" height="855" alt="Diagrama sin título drawio (4)" src="https://github.com/user-attachments/assets/75a3250a-5974-404d-b1a1-1e0e3092361f" />
 
 
-# Consolidado Actualizado con patrón strategy
-<img width="1366" height="705" alt="Clases drawio (1)" src="https://github.com/user-attachments/assets/39f5bfc3-29b1-463a-81db-eb76ee99ffab" />
+# Consolidado Actualizado
+<img width="2191" height="1486" alt="consolidado18nov (1)" src="https://github.com/user-attachments/assets/f57aa383-5ecf-4c4c-8258-733dcb41b216" />
 
 
 # Glosario
