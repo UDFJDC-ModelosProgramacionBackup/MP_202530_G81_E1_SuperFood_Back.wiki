@@ -103,7 +103,7 @@
 | HU10 | Como usuario quiero ver la ficha de un restaurante con estrellas, chefs, horarios, ubicación y galería de fotos para decidir si lo visito. |
 | Criterios de aceptación | • El sistema muestra toda la información relevante del restaurante. <br> • El usuario puede ver la galería de fotos. <br> • Si el restaurante no tiene chefs registrados, se muestra un mensaje informativo. |
 
-**(Espacio para mockup)**  
+<img width="1871" height="830" alt="image" src="https://github.com/user-attachments/assets/af9fa9a4-fd2f-4e75-8bda-f1cc762ca29c" />
 <br><br>
 
 ---
@@ -113,8 +113,7 @@
 |---------|-------------|
 | HU11 | Como usuario quiero dejar comentarios sobre un restaurante para compartir mi experiencia con otros usuarios. |
 | Criterios de aceptación | • El sistema permite escribir un comentario y asignar una calificación opcional. <br> • El restaurante muestra inmediatamente el nuevo comentario. <br> • No se permite enviar comentarios vacíos. |
-
-**(Espacio para mockup)**  
+ 
 <br><br>
 
 ---
@@ -125,7 +124,6 @@
 | HU12 | Como usuario quiero ver los comentarios dejados por otros usuarios sobre un restaurante para evaluar su calidad. |
 | Criterios de aceptación | • El sistema muestra todos los comentarios existentes del restaurante. <br> • Si no hay comentarios, se muestra un mensaje indicándolo. <br> • Cada comentario muestra nombre del usuario, fecha y texto. |
 
-**(Espacio para mockup)**  
 <br><br>
 
 ---
@@ -158,7 +156,7 @@
 | HU15 | Como usuario quiero ver un listado de chefs profesionales para elegir con quién aprender y contratar servicios. |
 | Criterios de aceptación | • El sistema muestra todos los chefs profesionales registrados. <br> • Cada chef muestra foto, especialidad y reseña promedio. <br> • Si no hay chefs, el sistema muestra un mensaje. |
 
-**(Espacio para mockup)**  
+<img width="1871" height="830" alt="image" src="https://github.com/user-attachments/assets/eff27833-15e5-4c87-9fc2-a13828747392" />
 <br><br>
 
 ---
@@ -169,7 +167,7 @@
 | HU16 | Como usuario quiero ver los servicios que ofrece un chef profesional para escoger los que más me interesen. |
 | Criterios de aceptación | • El sistema lista todos los servicios del chef. <br> • Cada servicio muestra descripción, precio y duración. <br> • Si el chef no tiene servicios, aparece un mensaje. |
 
-**(Espacio para mockup)**  
+<img width="1831" height="830" alt="image" src="https://github.com/user-attachments/assets/36e92570-04be-494b-9fde-e6113e1997a9" /> 
 <br><br>
 
 ---
@@ -180,7 +178,7 @@
 | HU17 | Como usuario quiero acceder al perfil detallado de un chef profesional para ver su experiencia, especialidades y contacto. |
 | Criterios de aceptación | • El perfil muestra datos completos del chef. <br> • Se muestran certificados o fotos si están disponibles. <br> • Si el chef no tiene información extra, se muestra solo lo básico. |
 
-**(Espacio para mockup)**  
+<img width="1878" height="833" alt="image" src="https://github.com/user-attachments/assets/8ac1f7cf-bcb6-4a70-bd65-92224b35b8eb" />
 <br><br>
 
 ---
@@ -191,7 +189,7 @@
 | HU18 | Como usuario quiero ver un listado de chefs aficionados para explorar sus recetas y estilo. |
 | Criterios de aceptación | • El sistema lista todos los chefs aficionados disponibles. <br> • Cada aficionado muestra su especialidad y recetas destacadas. <br> • Si no hay aficionados registrados, se indica. |
 
-**(Espacio para mockup)**  
+<img width="1871" height="830" alt="image" src="https://github.com/user-attachments/assets/6ab80993-de25-4362-9e63-4edc1c44e88f" /> 
 <br><br>
 
 ---
@@ -202,7 +200,7 @@
 | HU19 | Como usuario quiero ver el perfil detallado de un chef aficionado para conocer su estilo culinario y trayectoria. |
 | Criterios de aceptación | • El sistema muestra información personal básica y sus recetas. <br> • Si el aficionado no tiene recetas, se indica. <br> • Se permite ver su galería si existe. |
 
-**(Espacio para mockup)**  
+<img width="1878" height="833" alt="image" src="https://github.com/user-attachments/assets/4492eb89-e758-46da-80dc-c6ce2c813f03" />
 <br><br>
 
 ---
@@ -246,7 +244,7 @@
 | HU23 | Como usuario quiero registrarme para crear mi cuenta personal y acceder a SuperFood. |
 | Criterios de aceptación | • Se requiere nombre, correo y contraseña. <br> • El correo no puede estar ya registrado. <br> • El sistema confirma el registro y redirige al inicio de sesión. |
 
-**(Espacio para mockup)**  
+<img width="1891" height="870" alt="image" src="https://github.com/user-attachments/assets/534fb32d-4028-451a-aa08-b7c44978313c" />
 <br><br>
 
 ---
@@ -257,7 +255,7 @@
 | HU24 | Como usuario quiero iniciar sesión con mi correo y contraseña para acceder a mis funciones. |
 | Criterios de aceptación | • El sistema valida correo y contraseña. <br> • Si las credenciales son incorrectas, se muestra error. <br> • El usuario es redirigido a su perfil al iniciar sesión. |
 
-**(Espacio para mockup)**  
+<img width="1885" height="848" alt="image" src="https://github.com/user-attachments/assets/dd321026-e8e5-4c18-8968-f84eb41cda91" />
 <br><br>
 
 ---
@@ -268,7 +266,7 @@
 | HU25 | Como usuario quiero contratar un evento culinario ofrecido por chefs profesionales. |
 | Criterios de aceptación | • El sistema muestra disponibilidad y precio. <br> • El usuario puede confirmar la contratación. <br> • El evento aparece en su lista de inscritos. |
 
-**(Espacio para mockup)**  
+<img width="1865" height="846" alt="image" src="https://github.com/user-attachments/assets/bb11f2de-4b66-4845-8d2f-c93b1ea07379" />
 <br><br>
 
 ---
